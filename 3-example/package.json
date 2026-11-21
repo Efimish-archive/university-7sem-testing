@@ -1,0 +1,40 @@
+{
+  "name": "university-7sem-testing-3",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
+    "db:push": "drizzle-kit push",
+    "format": "prettier --write .",
+    "test": "vitest",
+    "coverage": "vitest --coverage"
+  },
+  "dependencies": {
+    "@elysia/bearer": "^1.4.4",
+    "@elysia/cors": "^1.4.3",
+    "@elysia/jwt": "^1.4.2",
+    "@elysia/openapi": "^1.4.17",
+    "@elysiajs/node": "^1.4.5",
+    "@libsql/client": "^0.18.0",
+    "argon2": "^0.45.2",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "1.0.0-rc.6",
+    "elysia": "^1.4.32",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "drizzle-kit": "1.0.0-rc.6",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

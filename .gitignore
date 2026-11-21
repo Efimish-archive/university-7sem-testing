@@ -1,3 +1,6 @@
+# General
+.DS_Store
+
 # Logs
 logs
 *.log
@@ -83,6 +86,9 @@ out
 dist
 .output
 
+# NitroJS
+.nitro/
+
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
@@ -142,10 +148,19 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-# macOS-specific files
-.DS_Store
+# Astro generated types
+.astro/
 
-# emulared drive
-# Business documents live on a mounted drive and must not be committed.
-# The .docx references in Doc/ itself stay tracked.
-Doc/*/
+# Turbo Repo (https://turborepo.dev/)
+.turbo
+
+# Nx (https://nx.dev/)
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
+
+# Локальная SQLite БД сервиса подписок (3/)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
