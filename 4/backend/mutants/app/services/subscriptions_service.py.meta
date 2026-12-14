@@ -1,0 +1,641 @@
+{
+    "exit_code_by_key": {
+        "app.services.subscriptions_service.x_create_subscription__mutmut_1": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_2": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_3": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_4": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_5": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_6": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_7": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_8": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_9": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_10": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_11": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_12": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_13": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_14": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_15": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_16": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_17": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_18": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_19": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_20": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_21": 1,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_22": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_1": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_2": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_3": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_4": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_5": 1,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_6": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_1": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_2": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_3": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_4": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_5": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_6": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_7": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_8": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_9": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_10": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_11": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_12": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_13": 1,
+        "app.services.subscriptions_service.x_update_status__mutmut_14": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_1": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_2": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_3": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_4": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_5": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_6": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_7": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_8": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_9": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_10": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_11": 1,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_12": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_1": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_2": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_3": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_4": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_5": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_6": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_7": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_8": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_9": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_10": 1,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_11": 1
+    },
+    "hash_by_function_name": {
+        "x_create_subscription": "ec94710c31f8",
+        "x_list_subscriptions": "bcec60453b30",
+        "x_update_status": "d44ccd24c3c9",
+        "x_soft_delete": "52b29ae38b6c",
+        "x__get_owned_subscription": "423080a11868"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.services.subscriptions_service.x_update_status__mutmut_1": 0.079759,
+        "app.services.subscriptions_service.x_update_status__mutmut_2": 0.082108,
+        "app.services.subscriptions_service.x_update_status__mutmut_3": 0.097228,
+        "app.services.subscriptions_service.x_update_status__mutmut_4": 0.089972,
+        "app.services.subscriptions_service.x_update_status__mutmut_5": 0.085422,
+        "app.services.subscriptions_service.x_update_status__mutmut_6": 0.082719,
+        "app.services.subscriptions_service.x_update_status__mutmut_7": 0.084691,
+        "app.services.subscriptions_service.x_update_status__mutmut_8": 0.071553,
+        "app.services.subscriptions_service.x_update_status__mutmut_9": 0.077138,
+        "app.services.subscriptions_service.x_update_status__mutmut_10": 0.077156,
+        "app.services.subscriptions_service.x_update_status__mutmut_11": 0.075195,
+        "app.services.subscriptions_service.x_update_status__mutmut_12": 0.074169,
+        "app.services.subscriptions_service.x_update_status__mutmut_14": 0.073748,
+        "app.services.subscriptions_service.x_update_status__mutmut_13": 0.081988,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_1": 0.073549,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_2": 0.073436,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_3": 0.133373,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_4": 0.125905,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_5": 0.135322,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_6": 0.088824,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_7": 0.074406,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_8": 0.076381,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_9": 0.075635,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_10": 0.07465,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_11": 0.074727,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_12": 0.072737,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_1": 0.077985,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_2": 0.076224,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_3": 0.077636,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_4": 0.078996,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_5": 0.076558,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_6": 0.076534,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_7": 0.075456,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_8": 0.078304,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_9": 0.075959,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_10": 0.075962,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_1": 0.071608,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_11": 0.082365,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_2": 0.075621,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_3": 0.071687,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_4": 0.072251,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_5": 0.07229,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_6": 0.071437,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_1": 0.075725,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_2": 0.082186,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_3": 0.083082,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_5": 0.074221,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_4": 0.087886,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_6": 0.079473,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_7": 0.07816,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_8": 0.079179,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_9": 0.079279,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_10": 1.790418,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_11": 1.788532,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_12": 1.765019,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_14": 0.050989,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_15": 0.054581,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_16": 0.055876,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_17": 0.05675,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_18": 0.055057,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_19": 0.068998,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_20": 0.069313,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_21": 0.080153,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_22": 0.078587,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_13": 1.869809
+    },
+    "estimated_durations_by_key": {
+        "app.services.subscriptions_service.x_update_status__mutmut_1": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_2": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_3": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_4": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_5": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_6": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_7": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_8": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_9": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_10": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_11": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_12": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_13": 0.013521125030820258,
+        "app.services.subscriptions_service.x_update_status__mutmut_14": 0.013521125030820258,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_1": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_2": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_3": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_4": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_5": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_6": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_7": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_8": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_9": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_10": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_11": 0.015762501992867328,
+        "app.services.subscriptions_service.x_soft_delete__mutmut_12": 0.015762501992867328,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_1": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_2": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_3": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_4": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_5": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_6": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_7": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_8": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_9": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_10": 0.02914421101741027,
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_11": 0.02914421101741027,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_1": 0.81761858399841,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_2": 0.81761858399841,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_3": 0.81761858399841,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_4": 0.81761858399841,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_5": 0.81761858399841,
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_6": 0.81761858399841,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_1": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_2": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_3": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_4": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_5": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_6": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_7": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_8": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_9": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_10": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_11": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_12": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_13": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_14": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_15": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_16": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_17": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_18": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_19": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_20": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_21": 0.848696502042003,
+        "app.services.subscriptions_service.x_create_subscription__mutmut_22": 0.848696502042003
+    },
+    "source_span_by_key": {
+        "app.services.subscriptions_service.x_create_subscription__mutmut_1": [
+            28,
+            14,
+            28,
+            20
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_2": [
+            29,
+            14,
+            31,
+            9
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_3": [
+            30,
+            40,
+            30,
+            64
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_4": [
+            30,
+            40,
+            30,
+            44
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_5": [
+            32,
+            4,
+            40,
+            5
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_6": [
+            33,
+            8,
+            33,
+            12
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_7": [
+            33,
+            8,
+            33,
+            12
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_8": [
+            34,
+            8,
+            34,
+            17
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_9": [
+            34,
+            8,
+            34,
+            17
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_10": [
+            35,
+            8,
+            35,
+            15
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_11": [
+            35,
+            8,
+            35,
+            15
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_12": [
+            36,
+            8,
+            36,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_13": [
+            36,
+            8,
+            36,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_14": [
+            37,
+            8,
+            37,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_15": [
+            37,
+            8,
+            37,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_16": [
+            38,
+            8,
+            38,
+            20
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_17": [
+            38,
+            8,
+            38,
+            20
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_18": [
+            39,
+            8,
+            39,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_19": [
+            39,
+            8,
+            39,
+            16
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_20": [
+            39,
+            18,
+            39,
+            26
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_21": [
+            39,
+            18,
+            39,
+            26
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_22": [
+            41,
+            11,
+            41,
+            47
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_1": [
+            47,
+            19,
+            47,
+            56
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_2": [
+            47,
+            62,
+            47,
+            70
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_3": [
+            47,
+            62,
+            47,
+            70
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_4": [
+            47,
+            71,
+            47,
+            84
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_5": [
+            47,
+            75,
+            47,
+            84
+        ],
+        "app.services.subscriptions_service.x_list_subscriptions__mutmut_6": [
+            47,
+            75,
+            47,
+            84
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_1": [
+            53,
+            18,
+            53,
+            24
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_2": [
+            54,
+            14,
+            56,
+            9
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_3": [
+            55,
+            40,
+            55,
+            70
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_4": [
+            55,
+            40,
+            55,
+            44
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_5": [
+            57,
+            4,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_6": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_7": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_8": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_9": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_10": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_11": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_12": [
+            58,
+            4,
+            58,
+            39
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_13": [
+            58,
+            17,
+            58,
+            25
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_14": [
+            58,
+            17,
+            58,
+            25
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_1": [
+            64,
+            4,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_2": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_3": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_4": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_5": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_6": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_7": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_8": [
+            65,
+            4,
+            65,
+            38
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_9": [
+            65,
+            17,
+            65,
+            25
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_10": [
+            65,
+            17,
+            65,
+            25
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_11": [
+            65,
+            29,
+            65,
+            38
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_12": [
+            65,
+            29,
+            65,
+            38
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_1": [
+            71,
+            4,
+            71,
+            58
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_2": [
+            71,
+            19,
+            71,
+            58
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_3": [
+            72,
+            7,
+            72,
+            65
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_4": [
+            72,
+            20,
+            72,
+            22
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_5": [
+            72,
+            44,
+            72,
+            53
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_6": [
+            72,
+            44,
+            72,
+            53
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_7": [
+            72,
+            54,
+            72,
+            65
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_8": [
+            73,
+            14,
+            73,
+            65
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_9": [
+            73,
+            40,
+            73,
+            64
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_10": [
+            73,
+            40,
+            73,
+            64
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_11": [
+            73,
+            40,
+            73,
+            64
+        ]
+    },
+    "removed_span_by_key": {
+        "app.services.subscriptions_service.x_create_subscription__mutmut_2": [
+            30,
+            12,
+            30,
+            66
+        ],
+        "app.services.subscriptions_service.x_create_subscription__mutmut_5": [
+            32,
+            19,
+            40,
+            5
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_2": [
+            55,
+            12,
+            55,
+            72
+        ],
+        "app.services.subscriptions_service.x_update_status__mutmut_5": [
+            57,
+            19,
+            57,
+            75
+        ],
+        "app.services.subscriptions_service.x_soft_delete__mutmut_1": [
+            64,
+            19,
+            64,
+            75
+        ],
+        "app.services.subscriptions_service.x__get_owned_subscription__mutmut_1": [
+            71,
+            19,
+            71,
+            58
+        ]
+    }
+}

@@ -1,0 +1,1048 @@
+{
+    "exit_code_by_key": {
+        "app.services.analytics_service.x_add_months__mutmut_1": 1,
+        "app.services.analytics_service.x_add_months__mutmut_2": 1,
+        "app.services.analytics_service.x_add_months__mutmut_3": 1,
+        "app.services.analytics_service.x_add_months__mutmut_4": 1,
+        "app.services.analytics_service.x_add_months__mutmut_5": 1,
+        "app.services.analytics_service.x_add_months__mutmut_6": 1,
+        "app.services.analytics_service.x_add_months__mutmut_7": 1,
+        "app.services.analytics_service.x_add_months__mutmut_8": -24,
+        "app.services.analytics_service.x_add_months__mutmut_9": 1,
+        "app.services.analytics_service.x_add_months__mutmut_10": 1,
+        "app.services.analytics_service.x_add_months__mutmut_11": 1,
+        "app.services.analytics_service.x_add_months__mutmut_12": 1,
+        "app.services.analytics_service.x_add_months__mutmut_13": 1,
+        "app.services.analytics_service.x_add_months__mutmut_14": 1,
+        "app.services.analytics_service.x_add_months__mutmut_15": 1,
+        "app.services.analytics_service.x_add_months__mutmut_16": 1,
+        "app.services.analytics_service.x_add_months__mutmut_17": 1,
+        "app.services.analytics_service.x_add_months__mutmut_18": 1,
+        "app.services.analytics_service.x_add_months__mutmut_19": 1,
+        "app.services.analytics_service.x_add_months__mutmut_20": 1,
+        "app.services.analytics_service.x_add_months__mutmut_21": 1,
+        "app.services.analytics_service.x_add_months__mutmut_22": 1,
+        "app.services.analytics_service.x_add_months__mutmut_23": 1,
+        "app.services.analytics_service.x_add_months__mutmut_24": 1,
+        "app.services.analytics_service.x_add_months__mutmut_25": 1,
+        "app.services.analytics_service.x_add_months__mutmut_26": 1,
+        "app.services.analytics_service.x_add_months__mutmut_27": 1,
+        "app.services.analytics_service.x_add_months__mutmut_28": 1,
+        "app.services.analytics_service.x_add_months__mutmut_29": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_1": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_2": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_3": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_4": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_5": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_6": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_7": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_8": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_9": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_10": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_11": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_12": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_13": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_14": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_15": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_16": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_17": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_18": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_19": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_20": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_21": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_22": 1,
+        "app.services.analytics_service.x_next_billing_date__mutmut_23": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_1": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_2": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_3": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_4": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_5": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_6": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_7": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_8": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_9": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_10": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_11": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_12": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_13": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_14": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_15": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_16": 1,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_17": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_1": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_2": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_3": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_4": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_5": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_6": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_7": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_8": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_9": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_10": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_11": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_12": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_13": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_14": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_15": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_16": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_17": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_18": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_19": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_20": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_21": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_22": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_23": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_24": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_25": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_26": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_27": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_28": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_29": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_30": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_31": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_32": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_33": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_34": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_35": 1,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_36": 1
+    },
+    "hash_by_function_name": {
+        "x_add_months": "0c97249778b1",
+        "x_next_billing_date": "b32a8b81dad6",
+        "x_count_charges_in_range": "4d8da6cbcbfa",
+        "x_calculate_expenses": "29f0cda7bdd0"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.services.analytics_service.x_add_months__mutmut_2": 0.04761,
+        "app.services.analytics_service.x_add_months__mutmut_3": 0.049348,
+        "app.services.analytics_service.x_add_months__mutmut_1": 0.053734,
+        "app.services.analytics_service.x_add_months__mutmut_4": 0.04965,
+        "app.services.analytics_service.x_add_months__mutmut_6": 0.047111,
+        "app.services.analytics_service.x_add_months__mutmut_5": 0.052202,
+        "app.services.analytics_service.x_add_months__mutmut_7": 0.049908,
+        "app.services.analytics_service.x_add_months__mutmut_9": 0.053773,
+        "app.services.analytics_service.x_add_months__mutmut_10": 0.05436,
+        "app.services.analytics_service.x_add_months__mutmut_11": 0.05486,
+        "app.services.analytics_service.x_add_months__mutmut_12": 0.054573,
+        "app.services.analytics_service.x_add_months__mutmut_13": 0.054267,
+        "app.services.analytics_service.x_add_months__mutmut_14": 0.054188,
+        "app.services.analytics_service.x_add_months__mutmut_15": 0.06196,
+        "app.services.analytics_service.x_add_months__mutmut_16": 0.064018,
+        "app.services.analytics_service.x_add_months__mutmut_17": 0.065003,
+        "app.services.analytics_service.x_add_months__mutmut_18": 0.076875,
+        "app.services.analytics_service.x_add_months__mutmut_19": 0.080697,
+        "app.services.analytics_service.x_add_months__mutmut_20": 0.080789,
+        "app.services.analytics_service.x_add_months__mutmut_22": 0.080224,
+        "app.services.analytics_service.x_add_months__mutmut_23": 0.081341,
+        "app.services.analytics_service.x_add_months__mutmut_21": 0.097322,
+        "app.services.analytics_service.x_add_months__mutmut_24": 0.085911,
+        "app.services.analytics_service.x_add_months__mutmut_25": 0.086301,
+        "app.services.analytics_service.x_add_months__mutmut_26": 0.088044,
+        "app.services.analytics_service.x_add_months__mutmut_27": 0.08128,
+        "app.services.analytics_service.x_add_months__mutmut_28": 0.081315,
+        "app.services.analytics_service.x_add_months__mutmut_29": 0.080766,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_1": 0.085818,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_3": 0.085952,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_2": 0.101347,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_5": 0.083529,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_4": 0.103734,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_6": 0.086266,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_8": 0.07747,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_7": 0.087206,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_9": 0.086278,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_10": 0.082041,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_11": 0.082439,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_12": 0.083464,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_13": 0.086623,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_14": 0.087072,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_15": 0.084736,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_16": 0.079616,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_17": 0.079701,
+        "app.services.analytics_service.x_next_billing_date__mutmut_1": 0.082351,
+        "app.services.analytics_service.x_next_billing_date__mutmut_2": 0.086194,
+        "app.services.analytics_service.x_next_billing_date__mutmut_3": 0.086997,
+        "app.services.analytics_service.x_next_billing_date__mutmut_6": 0.083788,
+        "app.services.analytics_service.x_next_billing_date__mutmut_5": 0.095403,
+        "app.services.analytics_service.x_next_billing_date__mutmut_7": 0.084599,
+        "app.services.analytics_service.x_next_billing_date__mutmut_8": 0.085531,
+        "app.services.analytics_service.x_next_billing_date__mutmut_4": 0.28059,
+        "app.services.analytics_service.x_next_billing_date__mutmut_9": 0.089256,
+        "app.services.analytics_service.x_next_billing_date__mutmut_10": 0.089136,
+        "app.services.analytics_service.x_next_billing_date__mutmut_11": 0.082606,
+        "app.services.analytics_service.x_next_billing_date__mutmut_12": 0.087218,
+        "app.services.analytics_service.x_next_billing_date__mutmut_13": 0.0891,
+        "app.services.analytics_service.x_next_billing_date__mutmut_14": 0.087385,
+        "app.services.analytics_service.x_next_billing_date__mutmut_15": 0.086925,
+        "app.services.analytics_service.x_next_billing_date__mutmut_16": 0.086656,
+        "app.services.analytics_service.x_next_billing_date__mutmut_17": 0.082327,
+        "app.services.analytics_service.x_next_billing_date__mutmut_18": 0.084011,
+        "app.services.analytics_service.x_next_billing_date__mutmut_19": 0.080777,
+        "app.services.analytics_service.x_next_billing_date__mutmut_20": 0.081231,
+        "app.services.analytics_service.x_next_billing_date__mutmut_21": 0.07992,
+        "app.services.analytics_service.x_next_billing_date__mutmut_22": 0.078504,
+        "app.services.analytics_service.x_next_billing_date__mutmut_23": 0.086706,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_1": 0.081345,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_2": 0.086078,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_3": 0.08516,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_4": 0.084643,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_5": 0.077327,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_6": 0.075321,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_7": 0.075795,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_8": 0.078765,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_9": 0.077759,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_10": 0.078298,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_11": 0.07669,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_12": 0.080899,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_13": 0.078668,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_14": 0.077678,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_15": 0.075933,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_16": 0.079415,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_17": 0.075265,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_18": 0.079796,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_19": 0.075873,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_20": 0.076273,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_21": 0.076164,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_22": 0.076007,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_23": 0.076709,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_24": 0.076276,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_25": 0.074372,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_26": 0.076518,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_27": 0.080857,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_28": 0.076035,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_29": 0.0795,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_30": 0.077696,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_31": 0.077821,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_32": 0.078064,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_33": 0.078466,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_34": 0.078487,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_35": 0.079504,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_36": 0.077887,
+        "app.services.analytics_service.x_add_months__mutmut_8": 15.175659
+    },
+    "estimated_durations_by_key": {
+        "app.services.analytics_service.x_add_months__mutmut_1": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_2": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_3": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_4": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_5": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_6": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_7": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_8": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_9": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_10": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_11": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_12": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_13": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_14": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_15": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_16": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_17": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_18": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_19": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_20": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_21": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_22": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_23": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_24": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_25": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_26": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_27": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_28": 0.011266624962445349,
+        "app.services.analytics_service.x_add_months__mutmut_29": 0.011266624962445349,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_1": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_2": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_3": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_4": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_5": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_6": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_7": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_8": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_9": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_10": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_11": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_12": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_13": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_14": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_15": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_16": 0.01152212597662583,
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_17": 0.01152212597662583,
+        "app.services.analytics_service.x_next_billing_date__mutmut_1": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_2": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_3": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_4": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_5": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_6": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_7": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_8": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_9": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_10": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_11": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_12": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_13": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_14": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_15": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_16": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_17": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_18": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_19": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_20": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_21": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_22": 0.011610875983024016,
+        "app.services.analytics_service.x_next_billing_date__mutmut_23": 0.011610875983024016,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_1": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_2": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_3": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_4": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_5": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_6": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_7": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_8": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_9": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_10": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_11": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_12": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_13": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_14": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_15": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_16": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_17": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_18": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_19": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_20": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_21": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_22": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_23": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_24": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_25": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_26": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_27": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_28": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_29": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_30": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_31": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_32": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_33": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_34": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_35": 0.019621417988673784,
+        "app.services.analytics_service.x_calculate_expenses__mutmut_36": 0.019621417988673784
+    },
+    "source_span_by_key": {
+        "app.services.analytics_service.x_add_months__mutmut_1": [
+            19,
+            4,
+            19,
+            32
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_2": [
+            19,
+            12,
+            19,
+            32
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_3": [
+            19,
+            12,
+            19,
+            23
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_4": [
+            19,
+            22,
+            19,
+            23
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_5": [
+            20,
+            4,
+            20,
+            31
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_6": [
+            20,
+            11,
+            20,
+            31
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_7": [
+            20,
+            20,
+            20,
+            31
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_8": [
+            20,
+            29,
+            20,
+            31
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_9": [
+            21,
+            4,
+            21,
+            26
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_10": [
+            21,
+            12,
+            21,
+            26
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_11": [
+            21,
+            12,
+            21,
+            22
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_12": [
+            21,
+            20,
+            21,
+            22
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_13": [
+            21,
+            25,
+            21,
+            26
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_14": [
+            22,
+            4,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_15": [
+            22,
+            10,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_16": [
+            22,
+            10,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_17": [
+            22,
+            10,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_18": [
+            22,
+            10,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_19": [
+            22,
+            21,
+            22,
+            53
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_20": [
+            22,
+            21,
+            22,
+            53
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_21": [
+            22,
+            21,
+            22,
+            53
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_22": [
+            22,
+            21,
+            22,
+            53
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_23": [
+            22,
+            54,
+            22,
+            55
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_24": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_25": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_26": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_27": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_28": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_29": [
+            23,
+            11,
+            23,
+            33
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_1": [
+            28,
+            13,
+            28,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_2": [
+            28,
+            17,
+            28,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_3": [
+            28,
+            17,
+            28,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_4": [
+            29,
+            15,
+            29,
+            42
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_5": [
+            29,
+            25,
+            29,
+            42
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_6": [
+            29,
+            40,
+            29,
+            41
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_7": [
+            30,
+            13,
+            30,
+            24
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_8": [
+            30,
+            17,
+            30,
+            24
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_9": [
+            30,
+            17,
+            30,
+            24
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_10": [
+            31,
+            15,
+            31,
+            37
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_11": [
+            31,
+            15,
+            31,
+            37
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_12": [
+            31,
+            15,
+            31,
+            37
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_13": [
+            31,
+            15,
+            31,
+            37
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_14": [
+            31,
+            35,
+            31,
+            36
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_15": [
+            32,
+            13,
+            32,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_16": [
+            32,
+            17,
+            32,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_17": [
+            32,
+            17,
+            32,
+            23
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_18": [
+            33,
+            15,
+            33,
+            38
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_19": [
+            33,
+            15,
+            33,
+            38
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_20": [
+            33,
+            15,
+            33,
+            38
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_21": [
+            33,
+            15,
+            33,
+            38
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_22": [
+            33,
+            35,
+            33,
+            37
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_23": [
+            34,
+            10,
+            34,
+            49
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_1": [
+            39,
+            16,
+            39,
+            26
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_2": [
+            40,
+            14,
+            40,
+            81
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_3": [
+            40,
+            36,
+            40,
+            80
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_4": [
+            40,
+            36,
+            40,
+            80
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_5": [
+            41,
+            4,
+            41,
+            15
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_6": [
+            41,
+            14,
+            41,
+            15
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_7": [
+            42,
+            4,
+            42,
+            24
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_8": [
+            43,
+            17,
+            43,
+            28
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_9": [
+            44,
+            18,
+            44,
+            31
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_10": [
+            45,
+            12,
+            45,
+            24
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_11": [
+            45,
+            12,
+            45,
+            24
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_12": [
+            45,
+            23,
+            45,
+            24
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_13": [
+            46,
+            8,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_14": [
+            46,
+            18,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_15": [
+            46,
+            18,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_16": [
+            46,
+            18,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_17": [
+            46,
+            18,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_1": [
+            55,
+            16,
+            55,
+            26
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_2": [
+            56,
+            14,
+            56,
+            81
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_3": [
+            56,
+            36,
+            56,
+            80
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_4": [
+            56,
+            36,
+            56,
+            80
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_5": [
+            57,
+            4,
+            57,
+            15
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_6": [
+            57,
+            12,
+            57,
+            15
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_7": [
+            59,
+            24,
+            59,
+            32
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_8": [
+            59,
+            24,
+            59,
+            32
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_9": [
+            59,
+            33,
+            59,
+            45
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_10": [
+            59,
+            37,
+            59,
+            45
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_11": [
+            59,
+            37,
+            59,
+            45
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_12": [
+            60,
+            12,
+            60,
+            20
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_13": [
+            61,
+            8,
+            61,
+            42
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_14": [
+            61,
+            29,
+            61,
+            41
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_15": [
+            61,
+            29,
+            61,
+            41
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_16": [
+            62,
+            8,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_17": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_18": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_19": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_20": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_21": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_22": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_23": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_24": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_25": [
+            62,
+            61,
+            62,
+            69
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_26": [
+            62,
+            61,
+            62,
+            69
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_27": [
+            63,
+            8,
+            63,
+            49
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_28": [
+            63,
+            8,
+            63,
+            49
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_29": [
+            63,
+            17,
+            63,
+            49
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_30": [
+            63,
+            30,
+            63,
+            38
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_31": [
+            63,
+            30,
+            63,
+            38
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_32": [
+            64,
+            11,
+            64,
+            26
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_33": [
+            64,
+            11,
+            64,
+            26
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_34": [
+            64,
+            11,
+            64,
+            26
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_35": [
+            64,
+            11,
+            64,
+            26
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_36": [
+            64,
+            24,
+            64,
+            25
+        ]
+    },
+    "removed_span_by_key": {
+        "app.services.analytics_service.x_add_months__mutmut_1": [
+            19,
+            12,
+            19,
+            32
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_5": [
+            20,
+            11,
+            20,
+            31
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_9": [
+            21,
+            12,
+            21,
+            26
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_14": [
+            22,
+            10,
+            22,
+            57
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_15": [
+            22,
+            14,
+            22,
+            19
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_16": [
+            22,
+            21,
+            22,
+            56
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_17": [
+            22,
+            14,
+            22,
+            19
+        ],
+        "app.services.analytics_service.x_add_months__mutmut_18": [
+            22,
+            21,
+            22,
+            56
+        ],
+        "app.services.analytics_service.x_next_billing_date__mutmut_23": [
+            34,
+            21,
+            34,
+            48
+        ],
+        "app.services.analytics_service.x_count_charges_in_range__mutmut_13": [
+            46,
+            18,
+            46,
+            52
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_13": [
+            61,
+            16,
+            61,
+            42
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_16": [
+            62,
+            18,
+            62,
+            91
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_18": [
+            62,
+            48,
+            62,
+            70
+        ],
+        "app.services.analytics_service.x_calculate_expenses__mutmut_22": [
+            62,
+            48,
+            62,
+            70
+        ]
+    }
+}

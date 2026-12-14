@@ -1,0 +1,331 @@
+{
+    "exit_code_by_key": {
+        "app.services.auth_service.x_register_user__mutmut_1": 1,
+        "app.services.auth_service.x_register_user__mutmut_2": 1,
+        "app.services.auth_service.x_register_user__mutmut_3": 1,
+        "app.services.auth_service.x_register_user__mutmut_4": 1,
+        "app.services.auth_service.x_register_user__mutmut_5": 1,
+        "app.services.auth_service.x_register_user__mutmut_6": 1,
+        "app.services.auth_service.x_register_user__mutmut_7": 1,
+        "app.services.auth_service.x_register_user__mutmut_8": 1,
+        "app.services.auth_service.x_register_user__mutmut_9": 1,
+        "app.services.auth_service.x_register_user__mutmut_10": 1,
+        "app.services.auth_service.x_register_user__mutmut_11": 1,
+        "app.services.auth_service.x_register_user__mutmut_12": 1,
+        "app.services.auth_service.x_register_user__mutmut_13": 1,
+        "app.services.auth_service.x_register_user__mutmut_14": 1,
+        "app.services.auth_service.x_register_user__mutmut_15": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_1": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_2": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_3": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_4": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_5": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_6": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_7": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_8": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_9": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_10": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_11": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_12": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_13": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_14": 1,
+        "app.services.auth_service.x_authenticate_user__mutmut_15": 1,
+        "app.services.auth_service.x_revoke_token__mutmut_1": 1,
+        "app.services.auth_service.x_is_token_revoked__mutmut_1": 1
+    },
+    "hash_by_function_name": {
+        "x_register_user": "493dc67476d1",
+        "x_authenticate_user": "026771088de0",
+        "x_revoke_token": "1cfe9dab4e54",
+        "x_is_token_revoked": "443502760543"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.services.auth_service.x_revoke_token__mutmut_1": 0.045617,
+        "app.services.auth_service.x_is_token_revoked__mutmut_1": 0.072763,
+        "app.services.auth_service.x_authenticate_user__mutmut_1": 0.555258,
+        "app.services.auth_service.x_authenticate_user__mutmut_2": 0.524834,
+        "app.services.auth_service.x_authenticate_user__mutmut_3": 0.046757,
+        "app.services.auth_service.x_authenticate_user__mutmut_4": 0.048152,
+        "app.services.auth_service.x_authenticate_user__mutmut_6": 0.48279,
+        "app.services.auth_service.x_authenticate_user__mutmut_5": 0.874754,
+        "app.services.auth_service.x_authenticate_user__mutmut_7": 0.466129,
+        "app.services.auth_service.x_authenticate_user__mutmut_8": 0.46379,
+        "app.services.auth_service.x_authenticate_user__mutmut_9": 0.464974,
+        "app.services.auth_service.x_authenticate_user__mutmut_12": 0.047813,
+        "app.services.auth_service.x_authenticate_user__mutmut_10": 0.464217,
+        "app.services.auth_service.x_authenticate_user__mutmut_13": 0.050105,
+        "app.services.auth_service.x_authenticate_user__mutmut_14": 0.050328,
+        "app.services.auth_service.x_authenticate_user__mutmut_15": 0.055119,
+        "app.services.auth_service.x_register_user__mutmut_2": 0.066994,
+        "app.services.auth_service.x_authenticate_user__mutmut_11": 0.530304,
+        "app.services.auth_service.x_register_user__mutmut_3": 9.904543,
+        "app.services.auth_service.x_register_user__mutmut_4": 9.828019,
+        "app.services.auth_service.x_register_user__mutmut_7": 0.067209,
+        "app.services.auth_service.x_register_user__mutmut_1": 10.30723,
+        "app.services.auth_service.x_register_user__mutmut_8": 0.855467,
+        "app.services.auth_service.x_register_user__mutmut_9": 0.859622,
+        "app.services.auth_service.x_register_user__mutmut_10": 0.465594,
+        "app.services.auth_service.x_register_user__mutmut_11": 0.464943,
+        "app.services.auth_service.x_register_user__mutmut_12": 0.464065,
+        "app.services.auth_service.x_register_user__mutmut_13": 0.46729,
+        "app.services.auth_service.x_register_user__mutmut_14": 0.071575,
+        "app.services.auth_service.x_register_user__mutmut_15": 0.467555,
+        "app.services.auth_service.x_register_user__mutmut_5": 9.706256,
+        "app.services.auth_service.x_register_user__mutmut_6": 9.662716
+    },
+    "estimated_durations_by_key": {
+        "app.services.auth_service.x_revoke_token__mutmut_1": 0.005096833992865868,
+        "app.services.auth_service.x_is_token_revoked__mutmut_1": 0.8793176269973628,
+        "app.services.auth_service.x_authenticate_user__mutmut_1": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_2": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_3": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_4": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_5": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_6": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_7": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_8": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_9": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_10": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_11": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_12": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_13": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_14": 4.08653125098499,
+        "app.services.auth_service.x_authenticate_user__mutmut_15": 4.08653125098499,
+        "app.services.auth_service.x_register_user__mutmut_1": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_2": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_3": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_4": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_5": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_6": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_7": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_8": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_9": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_10": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_11": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_12": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_13": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_14": 5.678327958987211,
+        "app.services.auth_service.x_register_user__mutmut_15": 5.678327958987211
+    },
+    "source_span_by_key": {
+        "app.services.auth_service.x_register_user__mutmut_1": [
+            16,
+            7,
+            16,
+            37
+        ],
+        "app.services.auth_service.x_register_user__mutmut_2": [
+            16,
+            38,
+            16,
+            44
+        ],
+        "app.services.auth_service.x_register_user__mutmut_3": [
+            17,
+            14,
+            17,
+            61
+        ],
+        "app.services.auth_service.x_register_user__mutmut_4": [
+            17,
+            38,
+            17,
+            60
+        ],
+        "app.services.auth_service.x_register_user__mutmut_5": [
+            17,
+            38,
+            17,
+            60
+        ],
+        "app.services.auth_service.x_register_user__mutmut_6": [
+            17,
+            38,
+            17,
+            60
+        ],
+        "app.services.auth_service.x_register_user__mutmut_7": [
+            18,
+            4,
+            22,
+            5
+        ],
+        "app.services.auth_service.x_register_user__mutmut_8": [
+            19,
+            8,
+            19,
+            12
+        ],
+        "app.services.auth_service.x_register_user__mutmut_9": [
+            19,
+            8,
+            19,
+            12
+        ],
+        "app.services.auth_service.x_register_user__mutmut_10": [
+            20,
+            8,
+            20,
+            15
+        ],
+        "app.services.auth_service.x_register_user__mutmut_11": [
+            20,
+            8,
+            20,
+            15
+        ],
+        "app.services.auth_service.x_register_user__mutmut_12": [
+            21,
+            8,
+            21,
+            18
+        ],
+        "app.services.auth_service.x_register_user__mutmut_13": [
+            21,
+            8,
+            21,
+            18
+        ],
+        "app.services.auth_service.x_register_user__mutmut_14": [
+            21,
+            20,
+            21,
+            43
+        ],
+        "app.services.auth_service.x_register_user__mutmut_15": [
+            23,
+            11,
+            23,
+            31
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_1": [
+            28,
+            4,
+            28,
+            41
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_2": [
+            28,
+            11,
+            28,
+            41
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_3": [
+            29,
+            7,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_4": [
+            29,
+            12,
+            29,
+            14
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_5": [
+            29,
+            23,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_6": [
+            29,
+            27,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_7": [
+            29,
+            27,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_8": [
+            29,
+            27,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_9": [
+            29,
+            27,
+            29,
+            70
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_10": [
+            29,
+            58,
+            29,
+            68
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_11": [
+            29,
+            58,
+            29,
+            68
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_12": [
+            30,
+            14,
+            30,
+            66
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_13": [
+            30,
+            38,
+            30,
+            65
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_14": [
+            30,
+            38,
+            30,
+            65
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_15": [
+            30,
+            38,
+            30,
+            65
+        ],
+        "app.services.auth_service.x_revoke_token__mutmut_1": [
+            36,
+            4,
+            36,
+            27
+        ],
+        "app.services.auth_service.x_is_token_revoked__mutmut_1": [
+            41,
+            11,
+            41,
+            38
+        ]
+    },
+    "removed_span_by_key": {
+        "app.services.auth_service.x_register_user__mutmut_7": [
+            18,
+            11,
+            22,
+            5
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_1": [
+            28,
+            11,
+            28,
+            41
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_7": [
+            29,
+            53,
+            29,
+            69
+        ],
+        "app.services.auth_service.x_authenticate_user__mutmut_9": [
+            29,
+            53,
+            29,
+            69
+        ]
+    }
+}
